@@ -1,8 +1,8 @@
 Reflexión de verificación responsable
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Angeli Marcela Florez Pinzon
+Fecha: 22/05/2026
+Nombre de la rama: angeli_florez
 
 Escribe una reflexión de 8 a 10 líneas respondiendo las siguientes preguntas:
 
@@ -11,4 +11,20 @@ Escribe una reflexión de 8 a 10 líneas respondiendo las siguientes preguntas:
 3. ¿Por qué la accesibilidad también es una forma de inclusión digital?
 4. ¿Qué relación tiene el formulario “Participa” con la participación ciudadana?
 
-Respuesta:
+Respuesta: 
+
+No se debe compartir cualquier información sin verificar porque puede generar 
+desinformación o pánico en la comunidad, además de proteger nuestra privacidad y la 
+de los demás. 
+
+La verificación responsable ayuda a proteger a la comunidad al evitar la propagación
+de noticias falsas, rumores o información engañosa que pueda afectar la convivencia
+pacífica y el bienestar colectivo.
+
+La accesibilidad también es una forma de inclusión digital porque permite que todas las
+personas, incluidas aquellas con discapacidades, puedan acceder y utilizar la
+tecnología de manera equitativa, fomentando su participación activa en la sociedad.
+
+El formulario “Participa” tiene relación con la participación ciudadana porque promueve 
+el derecho de las personas a expresar sus opiniones, ideas y necesidades, fortaleciendo 
+la democracia y la corresponsabilidad en la construcción de soluciones para la comunidad.
